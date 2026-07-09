@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Chess.com palette */
+  --bg-color: #312e2b;
+  --panel-bg: #262421;
+  --text-main: #ffffff;
+  --text-muted: #8b8987;
+  
+  --board-light: #ebecd0;
+  --board-dark: #779556;
+  
+  --highlight-valid: rgba(0, 0, 0, 0.15); /* dots */
+  --highlight-last-move: rgba(255, 255, 51, 0.5);
+  --highlight-selected: rgba(255, 255, 51, 0.5);
+  
+  --accent: #81b64c;
+  --accent-hover: #95c55a;
+  --danger: #ef4444;
+  --button-shadow: #537a2e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.panel {
+  background: var(--panel-bg);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.1s ease;
+  box-shadow: 0 4px 0 var(--button-shadow);
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+}
+
+.btn:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.btn-secondary {
+  background: #3c3a38;
+  color: #c3c2c1;
+  box-shadow: 0 4px 0 #201e1c;
+}
+
+.btn-secondary:hover {
+  background: #4d4a48;
+}
+
+.btn-secondary:active {
+  box-shadow: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 4px 0 var(--button-shadow);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #262421;
+}
+::-webkit-scrollbar-thumb {
+  background: #4d4a48;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6866;
+}
